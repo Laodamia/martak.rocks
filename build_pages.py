@@ -141,6 +141,12 @@ ROLES = (
              "Set up compliance for our UK trading entity.",
              "Make sure everyone gets paid, legally and on time. Also: contracts, bookkeeping, and automating anything that happens twice.",
          ])
+    + role("Mentor", 'Women and non-binary people moving into AI safety', "2025 to now",
+           "Helping people find their way into AI safety.", [
+               'Mentor at <a href="https://current-lab.org">CURRENT</a>\'s AI Futures Lab, a mastermind for mid-career women moving into AI safety. Ran a workshop on taking stock of your strengths, gave a talk and spoke on a panel.',
+               'Mentored a team at <a href="https://safeaigermany.org/">Safe AI Germany</a>\'s research incubator, who built the <a href="https://ai-safety-navigator.org">AI Safety Navigator</a>, an auto-updating directory of AI safety opportunities.',
+               "Mentoring women and non-binary people in AI safety through Magnify Mentoring.",
+           ])
     + role("Operations Support &amp; AI Policy Researcher", '<a href="https://www.longtermresilience.org">Centre for Long-Term Resilience</a>', "2024&ndash;25",
            "I helped a UK AI policy unit run smoother.", [
                'Co-authored <a href="https://www.longtermresilience.org/reports/frontier-ai-safety-frameworks-need-to-include-risk-governance/">Why frontier AI safety frameworks need to include risk governance</a>.',
@@ -259,7 +265,7 @@ deck, script = card_page("Pull a project", PROJECTS)
 # Images come from ../project-images/make_images.py (tritone + "-c" colour version for hover).
 SECTIONS = [
     ('Community &amp; facilitation', 'k1', 'I care about creating spaces where people feel safe to be vulnerable with each other.', [
-        ('Women/NB circle', '2026–now', 'A small sharing circle for women and non-binary people, in Berlin. A sample of topics: body, femininity, leadership, forbidden emotions.', 'women-circle', None, None),
+        ('Women/NB circle', '2026', 'A small sharing circle for women and non-binary people, in Berlin. A sample of topics: body, femininity, leadership, forbidden emotions.', 'women-circle', None, None),
         ('Authentic relating &amp; radical honesty workshops', '2023–now', 'Facilitating workshops for up to 60 people in Berlin, Malaysia, Vietnam and other places. Many words, and even more feelings expressed.', 'ar-rh', None, None),
         ('Facilitation training', '2026', 'Seven days of group facilitation training with Honesty Europe in Finland. I came home with confidence in leading people through processing challenging emotions.', 'parkano', None, None),
         ('Soulful Sunday', '2024', 'A one-day mindfulness festival in Vietnam: 100+ people, eight workshops, two rooms. It was meant to be just a quiet afternoon of two workshops!', 'soulful-sunday', 'https://www.instagram.com/reel/C5nQml-P4HM/', None),
@@ -296,6 +302,7 @@ SECTIONS = [
         ('Chatbots are the answer', '2018', 'A talk at Nomad Cafe in Las Palmas. Chatbots were the answer before LLMs.', 'talk-chatbots', 'https://docs.google.com/presentation/d/1bUzzbF59zKYIjSskbBp9FlpjJ1155uITZM1gFDNB0aY/edit?usp=sharing', None),
         ('Research-based career planning', '2019', 'A workshop at Hustler Villa in Bali and Hub53 in Chiang Mai. How to craft a dream career, according to research.', 'talk-career', 'https://docs.google.com/presentation/d/1Ro7wZ1Iejhx01WK3S4Ev-eeympmuOco-dr-6XUDvG6w/edit?usp=sharing', None),
         ('Intro to AI safety', '2024–25', 'Three intro talks on AI safety and alignment, at co-working spaces in Malaysia, Vietnam and Berlin. For people who’d heard the hype and wanted the worry.', 'talk-ai', 'https://docs.google.com/presentation/d/1agGuDVXl2M3aZnrO4LHKAEYsoGN4YUO2s-bh7CPTz98/edit?usp=sharing', None),
+        ('Obstacles to Prepare For', '2026', 'A talk and guided discussion at CURRENT’s AI Futures Lab, for women moving into AI safety mid-career. Rejections, silence, and rooms where you understand nothing.', 'talk-mastermind', None, '?'),
     ]),
 ]
 
@@ -362,7 +369,7 @@ PROJECTS_BODY = """
   <section class="hero">
     <div>
       <h1>Projects <i>in progress</i>.</h1>
-      <p>Things I worked on because I wanted to. Pull one from the stack, or browse the shelves below.</p>
+      <p>Things I worked on because I wanted to.</p>
     </div>
 {deck}
   </section>
@@ -447,8 +454,8 @@ page("index.html", "MK.AI", f"""
     <h2>Now</h2>
     <ul>
       <li><b><a href="https://futureimpact.group">FIG</a></b><span>Building the systems behind AI safety fellowships.</span></li>
-      <li><b>Mentoring</b><span>Women in AI safety, through Magnify Mentoring.</span></li>
-      <li><b>Community</b><span>Running a Women/NB circle in Berlin, and leading women in AI safety meetups at EAGs.</span></li>
+      <li><b>Mentoring</b><span>Women and non-binary people in AI safety, through Magnify Mentoring.</span></li>
+      <li><b>Community</b><span>Welfare, authentic relating and radical honesty at rationality events.</span></li>
     </ul>
   </section>
 """, script=ME_SCRIPT)
