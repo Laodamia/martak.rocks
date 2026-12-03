@@ -135,7 +135,7 @@ def role(title, org, when, line, bullets, extra=""):
 
 
 ROLES = (
-    role("Programme Operations Lead", '<a href="https://futureimpact.group">Future Impact Group</a>', "2025 to now",
+    role("Operations Lead", '<a href="https://futureimpact.group">Future Impact Group</a>', "2025 to now",
          "I'm the backend. I rebuilt how the fellowship picks people. Now I'm rebuilding the ops.", [
              "Built a three-stage selection process that lets a three-person team get through 7,000+ applications for 30 research projects.",
              "Set up compliance for our UK trading entity.",
